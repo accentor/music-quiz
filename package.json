@@ -14,7 +14,7 @@
     "@accentor/api-client-js": "^0.24.2",
     "@tailwindcss/postcss": "^4.3.3",
     "@vueuse/core": "^15.0.0",
-    "autoprefixer": "^10.6.2",
+    "autoprefixer": "^10.7.1",
     "pinia": "^4.1.0",
     "postcss": "^8.5.32",
     "tailwindcss": "^4.3.3",
